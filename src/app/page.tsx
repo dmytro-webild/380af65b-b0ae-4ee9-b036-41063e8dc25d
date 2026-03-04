@@ -52,30 +52,30 @@ export default function LandingPage() {
           background={{ variant: "aurora" }}
           leftCarouselItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/a-sophisticated-artificial-intelligence--1772622022658-c6989492.png",              imageAlt: "AI Interface Dashboard"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/a-sophisticated-artificial-intelligence--1772622022658-c6989492.png?_wi=1",              imageAlt: "AI Interface Dashboard"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/abstract-visualization-of-precision-and--1772622020707-f8a57fe8.png",              imageAlt: "Accuracy Visualization"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/abstract-visualization-of-precision-and--1772622020707-f8a57fe8.png?_wi=1",              imageAlt: "Accuracy Visualization"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/dynamic-illustration-of-lightning-fast-a-1772622021136-5ea66aea.png",              imageAlt: "Speed Performance"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/dynamic-illustration-of-lightning-fast-a-1772622021136-5ea66aea.png?_wi=1",              imageAlt: "Speed Performance"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/professional-security-and-privacy-visual-1772622023581-91da52d8.png",              imageAlt: "Security Features"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/professional-security-and-privacy-visual-1772622023581-91da52d8.png?_wi=1",              imageAlt: "Security Features"
             }
           ]}
           rightCarouselItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/professional-security-and-privacy-visual-1772622023581-91da52d8.png",              imageAlt: "Security Protection"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/professional-security-and-privacy-visual-1772622023581-91da52d8.png?_wi=2",              imageAlt: "Security Protection"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/a-sophisticated-artificial-intelligence--1772622022658-c6989492.png",              imageAlt: "AI Technology"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/a-sophisticated-artificial-intelligence--1772622022658-c6989492.png?_wi=2",              imageAlt: "AI Technology"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/dynamic-illustration-of-lightning-fast-a-1772622021136-5ea66aea.png",              imageAlt: "Performance Metrics"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/dynamic-illustration-of-lightning-fast-a-1772622021136-5ea66aea.png?_wi=2",              imageAlt: "Performance Metrics"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/abstract-visualization-of-precision-and--1772622020707-f8a57fe8.png",              imageAlt: "Quality Assurance"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/abstract-visualization-of-precision-and--1772622020707-f8a57fe8.png?_wi=2",              imageAlt: "Quality Assurance"
             }
           ]}
           buttons={[
@@ -95,16 +95,16 @@ export default function LandingPage() {
           tagIcon={CheckCircle}
           features={[
             {
-              title: "Precision Accuracy",              description: "Advanced algorithms ensure accurate, well-researched answers to complex questions",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/abstract-visualization-of-precision-and--1772622020707-f8a57fe8.png",              imageAlt: "Accuracy Feature"
+              title: "Precision Accuracy",              description: "Advanced algorithms ensure accurate, well-researched answers to complex questions",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/abstract-visualization-of-precision-and--1772622020707-f8a57fe8.png?_wi=3",              imageAlt: "Accuracy Feature"
             },
             {
-              title: "Lightning Speed",              description: "Get instant responses without waiting. Our AI processes queries in milliseconds",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/dynamic-illustration-of-lightning-fast-a-1772622021136-5ea66aea.png",              imageAlt: "Speed Feature"
+              title: "Lightning Speed",              description: "Get instant responses without waiting. Our AI processes queries in milliseconds",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/dynamic-illustration-of-lightning-fast-a-1772622021136-5ea66aea.png?_wi=3",              imageAlt: "Speed Feature"
             },
             {
-              title: "Enterprise Security",              description: "Your data is protected with military-grade encryption and privacy protocols",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/professional-security-and-privacy-visual-1772622023581-91da52d8.png",              imageAlt: "Security Feature"
+              title: "Enterprise Security",              description: "Your data is protected with military-grade encryption and privacy protocols",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/professional-security-and-privacy-visual-1772622023581-91da52d8.png?_wi=3",              imageAlt: "Security Feature"
             },
             {
-              title: "24/7 Availability",              description: "Access instant answers anytime, anywhere. Our AI never sleeps",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/a-sophisticated-artificial-intelligence--1772622022658-c6989492.png",              imageAlt: "Always Available"
+              title: "24/7 Availability",              description: "Access instant answers anytime, anywhere. Our AI never sleeps",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATgKbpY7eQWgxXd4si9TMlTF62/a-sophisticated-artificial-intelligence--1772622022658-c6989492.png?_wi=3",              imageAlt: "Always Available"
             }
           ]}
           gridVariant="two-columns-alternating-heights"
